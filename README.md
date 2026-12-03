@@ -22,11 +22,11 @@ The 32-layer development scan showed that accent-relevant steering is concentrat
 
 | Audio-encoder blocks (one-based) | LoRA rank per q/v projection |
 |---|---:|
-| 1--8 | 8 |
-| 9--15 | 12 |
-| **16--21** | **40** |
-| 22--28 | 12 |
-| 29--32 | 8 |
+| 1-8 | 8 |
+| 9-15 | 12 |
+| **16-21** | **40** |
+| 22-28 | 12 |
+| 29-32 | 8 |
 
 The total rank sum is 504 versus 512 for uniform rank-16 LoRA. LoRA is applied only to the audio encoder's query and value projections.
 
