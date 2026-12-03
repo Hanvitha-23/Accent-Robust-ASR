@@ -1,0 +1,225 @@
+# VCTK Locate: English vs Canadian (Mean Shift)
+# 33 English speakers vs 8 Canadian speakers
+
+experiment:
+  name: vctk_canadian_locate
+  seed: 1234
+  device: cuda
+  output_dir: ../experiment_outcome/locate/vctk_canadian/results
+  log_level: INFO
+
+model:
+  model_name: Qwen/Qwen2-Audio-7B
+  dtype: bfloat16
+  use_amp: false
+  device_map: cuda:0
+  trust_remote_code: true
+
+dataset:
+  name: VCTK
+  data_dir: ../data/vctk
+  dataset_file: ../data/vctk_locate_dataset.json
+
+  accent_groups:
+    group_a: English
+    group_b: Canadian
+
+  num_sentences: 15
+  expected_group_a_speakers: 33
+  expected_group_b_speakers: 8
+
+  sampling:
+    enabled: true
+    pairs_per_sentence: null
+    target_total_pairs: 1000
+    sampling_seed: 1234
+
+  audio:
+    sample_rate: 16000
+    cache_audio_features: true
+    standard_audio_cache_dir: .cache/audio_features_vctk
+    accent_audio_cache_dir: .cache/audio_features_vctk
+
+patching:
+  target_modules:
+  - audio_encoder
+  - projector
+  layer_search:
+    strategy: coarse_to_fine
+    coarse:
+      enabled: false
+      load_from_previous: null
+      audio_encoder_key_layers:
+      - 0
+      - 4
+      - 9
+      - 13
+      - 18
+      - 22
+      - 27
+      - 31
+      projector_key_layers: all
+      patching_direction: A_to_B
+    fine:
+      enabled: true
+      manual_override: true
+      target_layers:
+      - audio_tower.layers.0
+      - audio_tower.layers.1
+      - audio_tower.layers.2
+      - audio_tower.layers.3
+      - audio_tower.layers.4
+      - audio_tower.layers.5
+      - audio_tower.layers.6
+      - audio_tower.layers.7
+      - audio_tower.layers.8
+      - audio_tower.layers.9
+      - audio_tower.layers.10
+      - audio_tower.layers.11
+      - audio_tower.layers.12
+      - audio_tower.layers.13
+      - audio_tower.layers.14
+      - audio_tower.layers.15
+      - audio_tower.layers.16
+      - audio_tower.layers.17
+      - audio_tower.layers.18
+      - audio_tower.layers.19
+      - audio_tower.layers.20
+      - audio_tower.layers.21
+      - audio_tower.layers.22
+      - audio_tower.layers.23
+      - audio_tower.layers.24
+      - audio_tower.layers.25
+      - audio_tower.layers.26
+      - audio_tower.layers.27
+      - audio_tower.layers.28
+      - audio_tower.layers.29
+      - audio_tower.layers.30
+      - audio_tower.layers.31
+      patching_direction: bidirectional
+      expansion_range: 0
+  projector_ablation:
+    enabled: false
+  subspace_steering:
+    method: mean_shift
+    alpha: 1.0
+    compute_mean_shifts: true
+    compare_methods: false
+    mean_shift_max_pairs: 1000
+
+improvements:
+  probe_classifiers:
+    enabled: true
+    train_sample_size: 500
+    use_kfold: true
+    n_folds: 5
+    pooling_method: mean
+    classifier_config:
+      method: logistic
+      max_iter: 1000
+      random_state: 42
+  enhanced_metrics:
+    enabled: true
+    normalization:
+      method: absolute
+    statistical_analysis:
+      enabled: true
+      confidence_level: 0.95
+      bootstrap_samples: 10000
+  within_accent_test:
+    enabled: true
+    max_pairs_per_group: 500
+  generation_evaluation:
+    enabled: true
+    sample_size: 100
+    evaluate_on_top_layers: true
+    top_k: 5
+
+cache:
+  activation_cache:
+    enabled: true
+    standard_cache_dir: .cache/activation_cache_vctk
+    accent_cache_dir: .cache/activation_cache_vctk
+    standard_path_pattern: vctk
+    dtype: bfloat16
+    cache_layers: selected
+    overwrite: false
+    cache_baseline_metrics: true
+  cleanup_accent_after_experiment: false
+  batch_processing:
+    enabled: true
+    batch_size: 8
+
+evaluation:
+  primary_metric: alignment
+  alignment_evaluation:
+    enabled: true
+    similarity_metric: cosine
+    require_probe_validation: true
+    compute_bidirectional: true
+  ce_evaluation:
+    enabled: false
+    normalization: absolute
+  metrics:
+  - log_likelihood
+  - counterfactual_effect
+  - perplexity
+  teacher_forcing:
+    enabled: false
+    compute_perplexity: true
+    log_detailed_results: false
+  generation_validation:
+    enabled: true
+    subset_ratio: 0.1
+    generation_params:
+      do_sample: false
+      temperature: 0.0
+      num_beams: 1
+      max_new_tokens: 50
+    metrics:
+    - wer
+    - delta_wer
+
+output:
+  save_results: true
+  results_format:
+  - json
+  - csv
+  save_activations: false
+  save_intermediate_results: true
+  visualization:
+    enabled: true
+    plot_types:
+    - layer_sensitivity_heatmap
+    - counterfactual_effect_curve
+    - comparison_bar_chart
+    save_plots: true
+    plot_dir: ../experiment_outcome/locate/vctk_canadian/results/plots
+  logging:
+    log_to_file: true
+    log_file: ../experiment_outcome/locate/vctk_canadian/logs/experiment.log
+    console_output: true
+
+prompt:
+  mode: optimal
+  user_template: 'Identify the words spoken by the speaker and transcribe:'
+
+consistency:
+  torch:
+    manual_seed: 1234
+    cudnn_deterministic: true
+    cudnn_benchmark: false
+    grad_enabled: false
+  numpy:
+    random_seed: 1234
+  python_random:
+    seed: 1234
+  tokenizer:
+    use_same_instance: true
+    verify_token_consistency: true
+
+performance:
+  clear_cache_frequency: 20
+  num_workers: 8
+  show_progress_bar: true
+  progress_update_frequency: 1

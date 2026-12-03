@@ -1,0 +1,64 @@
+experiment:
+  name: l2arctic_layer_sensitivity_lora
+
+model:
+  name: Qwen/Qwen2-Audio-7B
+  dtype: float16
+  device_map: auto
+  local_files_only: false
+  max_memory:
+    0: 9GiB
+    1: 9GiB
+    2: 9GiB
+
+lora:
+  dropout: 0.05
+  target_modules: [q_proj, v_proj]
+  layer_groups:
+    - {layers: [0, 1, 2, 3, 4, 5, 6, 7], rank: 8, alpha: 8}
+    - {layers: [8, 9, 10, 11, 12, 13, 14], rank: 12, alpha: 12}
+    - {layers: [15, 16, 17, 18, 19, 20], rank: 40, alpha: 40}
+    - {layers: [21, 22, 23, 24, 25, 26, 27], rank: 12, alpha: 12}
+    - {layers: [28, 29, 30, 31], rank: 8, alpha: 8}
+
+training:
+  num_epochs: 5
+  max_steps: -1
+  per_device_batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 4.0e-5
+  lr_scheduler: cosine
+  warmup_ratio: 0.05
+  bf16: false
+  fp16: true
+  gradient_checkpointing: true
+  eval_strategy: epoch
+  save_strategy: epoch
+  load_best_model_at_end: true
+  run_final_eval: true
+  generation_max_length: 50
+  logging_steps: 10
+  num_workers: 4
+  max_label_length: 448
+  report_to: [tensorboard]
+
+data:
+  dataset: l2arctic
+  data_dir: data/l2arctic
+  sample_rate: 16000
+  val_ratio: 0.1
+  splits_json: finetune/data/l2arctic_strict_aligned_splits.local.json
+
+prompt:
+  user_template: "Identify the words spoken by the speaker and transcribe:"
+
+output:
+  base_dir: outputs/l2arctic_layer_sensitivity_lora
+
+reproducibility:
+  seed: 1234
+  data_seed: 1234
+  deterministic: true
+  cublas_deterministic: true
+  attn_implementation: sdpa
+

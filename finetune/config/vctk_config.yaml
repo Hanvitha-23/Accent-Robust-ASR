@@ -1,0 +1,88 @@
+# VCTK LoRA finetuning config.
+# LoRA on all 32 audio_tower encoder layers, trained on the same
+# accent utterances that steering uses for mean_shift computation.
+
+experiment:
+  name: vctk_strict_aligned
+
+model:
+  name: Qwen/Qwen2-Audio-7B
+  dtype: bfloat16
+  device_map: cuda:0
+
+lora:
+  rank: 16
+  alpha: 16
+  dropout: 0.05
+  target_modules:
+    - q_proj
+    - v_proj
+  layers_to_transform:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+
+training:
+  num_epochs: 3
+  per_device_batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 5.0e-5
+  lr_scheduler: linear
+  warmup_ratio: 0.05
+  bf16: true
+  gradient_checkpointing: false
+  eval_strategy: epoch
+  save_strategy: epoch
+  generation_max_length: 225
+  logging_steps: 10
+  num_workers: 4
+  max_label_length: 448
+
+data:
+  dataset: vctk
+  vctk_root: ../data/vctk
+  sample_rate: 16000
+  val_ratio: 0.1
+  splits_json: data/vctk_strict_aligned_splits.json
+
+prompt:
+  user_template: "Identify the words spoken by the speaker and transcribe:"
+
+output:
+  base_dir: ../experiment_outcome/finetune_vctk
+
+reproducibility:
+  seed: 1234
+  data_seed: 1234
+  deterministic: true
+  cublas_deterministic: true
+  attn_implementation: sdpa

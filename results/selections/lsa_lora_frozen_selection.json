@@ -1,0 +1,254 @@
+{
+  "accents": {
+    "arabic": {
+      "folds": [
+        {
+          "fold": 1,
+          "lsa_lora": {
+            "corpus_wer": 0.06878980891719745,
+            "exact_matches": 55,
+            "reference_words": 785,
+            "word_errors": 54
+          },
+          "lsa_minus_uniform_word_errors": -5,
+          "uniform_lora": {
+            "corpus_wer": 0.0751592356687898,
+            "exact_matches": 54,
+            "reference_words": 785,
+            "word_errors": 59
+          }
+        },
+        {
+          "fold": 2,
+          "lsa_lora": {
+            "corpus_wer": 0.06417112299465241,
+            "exact_matches": 55,
+            "reference_words": 748,
+            "word_errors": 48
+          },
+          "lsa_minus_uniform_word_errors": -6,
+          "uniform_lora": {
+            "corpus_wer": 0.07219251336898395,
+            "exact_matches": 52,
+            "reference_words": 748,
+            "word_errors": 54
+          }
+        },
+        {
+          "fold": 3,
+          "lsa_lora": {
+            "corpus_wer": 0.08650065530799476,
+            "exact_matches": 53,
+            "reference_words": 763,
+            "word_errors": 66
+          },
+          "lsa_minus_uniform_word_errors": -5,
+          "uniform_lora": {
+            "corpus_wer": 0.09305373525557012,
+            "exact_matches": 49,
+            "reference_words": 763,
+            "word_errors": 71
+          }
+        },
+        {
+          "fold": 4,
+          "lsa_lora": {
+            "corpus_wer": 0.07850707850707851,
+            "exact_matches": 55,
+            "reference_words": 777,
+            "word_errors": 61
+          },
+          "lsa_minus_uniform_word_errors": 3,
+          "uniform_lora": {
+            "corpus_wer": 0.07464607464607464,
+            "exact_matches": 56,
+            "reference_words": 777,
+            "word_errors": 58
+          }
+        }
+      ],
+      "folds_non_worse": 3,
+      "lsa_lora": {
+        "corpus_wer": 0.07452001301659616,
+        "exact_matches": 218,
+        "reference_words": 3073,
+        "word_errors": 229
+      },
+      "selected_system": "lsa_lora",
+      "uniform_lora": {
+        "corpus_wer": 0.07875040676863,
+        "exact_matches": 211,
+        "reference_words": 3073,
+        "word_errors": 242
+      }
+    },
+    "hindi": {
+      "folds": [
+        {
+          "fold": 1,
+          "lsa_lora": {
+            "corpus_wer": 0.04514363885088919,
+            "exact_matches": 62,
+            "reference_words": 731,
+            "word_errors": 33
+          },
+          "lsa_minus_uniform_word_errors": -4,
+          "uniform_lora": {
+            "corpus_wer": 0.0506155950752394,
+            "exact_matches": 61,
+            "reference_words": 731,
+            "word_errors": 37
+          }
+        },
+        {
+          "fold": 2,
+          "lsa_lora": {
+            "corpus_wer": 0.045513654096228866,
+            "exact_matches": 64,
+            "reference_words": 769,
+            "word_errors": 35
+          },
+          "lsa_minus_uniform_word_errors": 1,
+          "uniform_lora": {
+            "corpus_wer": 0.044213263979193757,
+            "exact_matches": 64,
+            "reference_words": 769,
+            "word_errors": 34
+          }
+        },
+        {
+          "fold": 3,
+          "lsa_lora": {
+            "corpus_wer": 0.05955334987593052,
+            "exact_matches": 54,
+            "reference_words": 806,
+            "word_errors": 48
+          },
+          "lsa_minus_uniform_word_errors": -1,
+          "uniform_lora": {
+            "corpus_wer": 0.060794044665012405,
+            "exact_matches": 54,
+            "reference_words": 806,
+            "word_errors": 49
+          }
+        },
+        {
+          "fold": 4,
+          "lsa_lora": {
+            "corpus_wer": 0.058503401360544216,
+            "exact_matches": 60,
+            "reference_words": 735,
+            "word_errors": 43
+          },
+          "lsa_minus_uniform_word_errors": -8,
+          "uniform_lora": {
+            "corpus_wer": 0.06938775510204082,
+            "exact_matches": 59,
+            "reference_words": 735,
+            "word_errors": 51
+          }
+        }
+      ],
+      "folds_non_worse": 3,
+      "lsa_lora": {
+        "corpus_wer": 0.052285432423544886,
+        "exact_matches": 240,
+        "reference_words": 3041,
+        "word_errors": 159
+      },
+      "selected_system": "lsa_lora",
+      "uniform_lora": {
+        "corpus_wer": 0.05623150279513318,
+        "exact_matches": 238,
+        "reference_words": 3041,
+        "word_errors": 171
+      }
+    },
+    "spanish": {
+      "folds": [
+        {
+          "fold": 1,
+          "lsa_lora": {
+            "corpus_wer": 0.07289002557544758,
+            "exact_matches": 53,
+            "reference_words": 782,
+            "word_errors": 57
+          },
+          "lsa_minus_uniform_word_errors": -4,
+          "uniform_lora": {
+            "corpus_wer": 0.07800511508951406,
+            "exact_matches": 54,
+            "reference_words": 782,
+            "word_errors": 61
+          }
+        },
+        {
+          "fold": 2,
+          "lsa_lora": {
+            "corpus_wer": 0.09164420485175202,
+            "exact_matches": 52,
+            "reference_words": 742,
+            "word_errors": 68
+          },
+          "lsa_minus_uniform_word_errors": -5,
+          "uniform_lora": {
+            "corpus_wer": 0.09838274932614555,
+            "exact_matches": 51,
+            "reference_words": 742,
+            "word_errors": 73
+          }
+        },
+        {
+          "fold": 3,
+          "lsa_lora": {
+            "corpus_wer": 0.08903225806451613,
+            "exact_matches": 49,
+            "reference_words": 775,
+            "word_errors": 69
+          },
+          "lsa_minus_uniform_word_errors": -13,
+          "uniform_lora": {
+            "corpus_wer": 0.10580645161290322,
+            "exact_matches": 47,
+            "reference_words": 775,
+            "word_errors": 82
+          }
+        },
+        {
+          "fold": 4,
+          "lsa_lora": {
+            "corpus_wer": 0.13358778625954199,
+            "exact_matches": 53,
+            "reference_words": 786,
+            "word_errors": 105
+          },
+          "lsa_minus_uniform_word_errors": -4,
+          "uniform_lora": {
+            "corpus_wer": 0.138676844783715,
+            "exact_matches": 52,
+            "reference_words": 786,
+            "word_errors": 109
+          }
+        }
+      ],
+      "folds_non_worse": 4,
+      "lsa_lora": {
+        "corpus_wer": 0.09692058346839547,
+        "exact_matches": 207,
+        "reference_words": 3085,
+        "word_errors": 299
+      },
+      "selected_system": "lsa_lora",
+      "uniform_lora": {
+        "corpus_wer": 0.1053484602917342,
+        "exact_matches": 204,
+        "reference_words": 3085,
+        "word_errors": 325
+      }
+    }
+  },
+  "created_utc": "2026-11-27T18:11:31.774002+00:00",
+  "criterion_declared_before_lsa_results": "select LSA-LoRA only when pooled development word errors decrease and LSA is no worse in at least three of four folds; otherwise use uniform LoRA",
+  "selection_data": "strict development only",
+  "test_metrics_used": false
+}

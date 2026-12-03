@@ -1,0 +1,24 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+*.tar.gz
+data/l2arctic/
+data/cmu_arctic/
+data/vctk/
+checkpoints/
+outputs/
+experiment_outcome/
+!results/
+*.safetensors
+*.bin
+*.pt
+*.pth
+submission_links.local.env
+
+
+# presentation decks are submitted separately (Moodle), not in the repo
+*.pptx
+presentation/

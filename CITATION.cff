@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Phonetic Analysis and Linguistically-Aware Activation Steering for Accent-Robust ASR"
+message: "If you use this course-project code, please cite this repository and the original activation-steering work."
+type: software
+authors:
+  - family-names: Mukkamala
+    given-names: Hanvitha Saraswathi
+repository-code: "https://github.com/Hanvitha-23/Accent-Robust-ASR"
+date-released: 2026-12-04
+license: MIT
+

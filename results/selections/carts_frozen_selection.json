@@ -1,0 +1,347 @@
+{
+  "arabic": {
+    "selected_configuration": "cartsres_l1619_s1",
+    "selection_metric": "accent-pooled development corpus WER",
+    "test_metrics_used": false,
+    "pooled_development_scores": [
+      {
+        "configuration": "lora_only",
+        "utterances": 350,
+        "word_errors": 242,
+        "reference_words": 3073,
+        "corpus_wer": 0.07875040676863,
+        "exact_matches": 211,
+        "mean_gate": 0.0
+      },
+      {
+        "configuration": "carts_l17_s0p5",
+        "utterances": 350,
+        "word_errors": 241,
+        "reference_words": 3073,
+        "corpus_wer": 0.0784249918646274,
+        "exact_matches": 212,
+        "mean_gate": 0.48136998916688023
+      },
+      {
+        "configuration": "carts_l17_s1",
+        "utterances": 350,
+        "word_errors": 245,
+        "reference_words": 3073,
+        "corpus_wer": 0.07972665148063782,
+        "exact_matches": 212,
+        "mean_gate": 0.48136998916688023
+      },
+      {
+        "configuration": "carts_l17_s2",
+        "utterances": 350,
+        "word_errors": 248,
+        "reference_words": 3073,
+        "corpus_wer": 0.08070289619264562,
+        "exact_matches": 208,
+        "mean_gate": 0.48136998916688023
+      },
+      {
+        "configuration": "carts_l1619_s0p5",
+        "utterances": 350,
+        "word_errors": 243,
+        "reference_words": 3073,
+        "corpus_wer": 0.0790758216726326,
+        "exact_matches": 212,
+        "mean_gate": 0.4923127539638733
+      },
+      {
+        "configuration": "carts_l1619_s1",
+        "utterances": 350,
+        "word_errors": 243,
+        "reference_words": 3073,
+        "corpus_wer": 0.0790758216726326,
+        "exact_matches": 211,
+        "mean_gate": 0.4961352670442057
+      },
+      {
+        "configuration": "carts_l1619_s2",
+        "utterances": 350,
+        "word_errors": 246,
+        "reference_words": 3073,
+        "corpus_wer": 0.08005206638464042,
+        "exact_matches": 208,
+        "mean_gate": 0.50116598800115
+      },
+      {
+        "configuration": "cartsres_l17_s0p5",
+        "utterances": 350,
+        "word_errors": 242,
+        "reference_words": 3073,
+        "corpus_wer": 0.07875040676863,
+        "exact_matches": 211,
+        "mean_gate": 0.48136998916688023
+      },
+      {
+        "configuration": "cartsres_l17_s1",
+        "utterances": 350,
+        "word_errors": 242,
+        "reference_words": 3073,
+        "corpus_wer": 0.07875040676863,
+        "exact_matches": 211,
+        "mean_gate": 0.48136998916688023
+      },
+      {
+        "configuration": "cartsres_l1619_s0p5",
+        "utterances": 350,
+        "word_errors": 242,
+        "reference_words": 3073,
+        "corpus_wer": 0.07875040676863,
+        "exact_matches": 211,
+        "mean_gate": 0.492031159272729
+      },
+      {
+        "configuration": "cartsres_l1619_s1",
+        "utterances": 350,
+        "word_errors": 238,
+        "reference_words": 3073,
+        "corpus_wer": 0.0774487471526196,
+        "exact_matches": 213,
+        "mean_gate": 0.4961038969046452
+      },
+      {
+        "configuration": "global_l17_s1_control",
+        "utterances": 350,
+        "word_errors": 250,
+        "reference_words": 3073,
+        "corpus_wer": 0.08135372600065083,
+        "exact_matches": 209,
+        "mean_gate": 1.0
+      }
+    ]
+  },
+  "hindi": {
+    "selected_configuration": "lora_only",
+    "selection_metric": "accent-pooled development corpus WER",
+    "test_metrics_used": false,
+    "pooled_development_scores": [
+      {
+        "configuration": "lora_only",
+        "utterances": 349,
+        "word_errors": 171,
+        "reference_words": 3041,
+        "corpus_wer": 0.05623150279513318,
+        "exact_matches": 238,
+        "mean_gate": 0.0
+      },
+      {
+        "configuration": "carts_l17_s0p5",
+        "utterances": 349,
+        "word_errors": 175,
+        "reference_words": 3041,
+        "corpus_wer": 0.057546859585662614,
+        "exact_matches": 236,
+        "mean_gate": 0.5702376007637673
+      },
+      {
+        "configuration": "carts_l17_s1",
+        "utterances": 349,
+        "word_errors": 178,
+        "reference_words": 3041,
+        "corpus_wer": 0.058533377178559685,
+        "exact_matches": 236,
+        "mean_gate": 0.5702376007637673
+      },
+      {
+        "configuration": "carts_l17_s2",
+        "utterances": 349,
+        "word_errors": 179,
+        "reference_words": 3041,
+        "corpus_wer": 0.058862216376192045,
+        "exact_matches": 234,
+        "mean_gate": 0.5702376007637673
+      },
+      {
+        "configuration": "carts_l1619_s0p5",
+        "utterances": 349,
+        "word_errors": 178,
+        "reference_words": 3041,
+        "corpus_wer": 0.058533377178559685,
+        "exact_matches": 236,
+        "mean_gate": 0.5743183541530598
+      },
+      {
+        "configuration": "carts_l1619_s1",
+        "utterances": 349,
+        "word_errors": 179,
+        "reference_words": 3041,
+        "corpus_wer": 0.058862216376192045,
+        "exact_matches": 236,
+        "mean_gate": 0.5800061323849072
+      },
+      {
+        "configuration": "carts_l1619_s2",
+        "utterances": 349,
+        "word_errors": 174,
+        "reference_words": 3041,
+        "corpus_wer": 0.057218020388030255,
+        "exact_matches": 238,
+        "mean_gate": 0.5866628415782108
+      },
+      {
+        "configuration": "cartsres_l17_s0p5",
+        "utterances": 349,
+        "word_errors": 172,
+        "reference_words": 3041,
+        "corpus_wer": 0.05656034199276554,
+        "exact_matches": 238,
+        "mean_gate": 0.5702376007637673
+      },
+      {
+        "configuration": "cartsres_l17_s1",
+        "utterances": 349,
+        "word_errors": 172,
+        "reference_words": 3041,
+        "corpus_wer": 0.05656034199276554,
+        "exact_matches": 238,
+        "mean_gate": 0.5702376007637673
+      },
+      {
+        "configuration": "cartsres_l1619_s0p5",
+        "utterances": 349,
+        "word_errors": 172,
+        "reference_words": 3041,
+        "corpus_wer": 0.05656034199276554,
+        "exact_matches": 238,
+        "mean_gate": 0.5745860862564768
+      },
+      {
+        "configuration": "cartsres_l1619_s1",
+        "utterances": 349,
+        "word_errors": 172,
+        "reference_words": 3041,
+        "corpus_wer": 0.05656034199276554,
+        "exact_matches": 238,
+        "mean_gate": 0.5814031666859278
+      },
+      {
+        "configuration": "global_l17_s1_control",
+        "utterances": 349,
+        "word_errors": 174,
+        "reference_words": 3041,
+        "corpus_wer": 0.057218020388030255,
+        "exact_matches": 236,
+        "mean_gate": 1.0
+      }
+    ]
+  },
+  "spanish": {
+    "selected_configuration": "carts_l1619_s1",
+    "selection_metric": "accent-pooled development corpus WER",
+    "test_metrics_used": false,
+    "pooled_development_scores": [
+      {
+        "configuration": "lora_only",
+        "utterances": 352,
+        "word_errors": 325,
+        "reference_words": 3085,
+        "corpus_wer": 0.1053484602917342,
+        "exact_matches": 204,
+        "mean_gate": 0.0
+      },
+      {
+        "configuration": "carts_l17_s0p5",
+        "utterances": 352,
+        "word_errors": 324,
+        "reference_words": 3085,
+        "corpus_wer": 0.10502431118314424,
+        "exact_matches": 204,
+        "mean_gate": 0.5647525308893158
+      },
+      {
+        "configuration": "carts_l17_s1",
+        "utterances": 352,
+        "word_errors": 325,
+        "reference_words": 3085,
+        "corpus_wer": 0.1053484602917342,
+        "exact_matches": 204,
+        "mean_gate": 0.5647525308893158
+      },
+      {
+        "configuration": "carts_l17_s2",
+        "utterances": 352,
+        "word_errors": 324,
+        "reference_words": 3085,
+        "corpus_wer": 0.10502431118314424,
+        "exact_matches": 202,
+        "mean_gate": 0.5647525308893158
+      },
+      {
+        "configuration": "carts_l1619_s0p5",
+        "utterances": 352,
+        "word_errors": 320,
+        "reference_words": 3085,
+        "corpus_wer": 0.10372771474878444,
+        "exact_matches": 205,
+        "mean_gate": 0.5743345365679654
+      },
+      {
+        "configuration": "carts_l1619_s1",
+        "utterances": 352,
+        "word_errors": 318,
+        "reference_words": 3085,
+        "corpus_wer": 0.10307941653160453,
+        "exact_matches": 205,
+        "mean_gate": 0.580474688963229
+      },
+      {
+        "configuration": "carts_l1619_s2",
+        "utterances": 352,
+        "word_errors": 321,
+        "reference_words": 3085,
+        "corpus_wer": 0.10405186385737439,
+        "exact_matches": 203,
+        "mean_gate": 0.5885657807097727
+      },
+      {
+        "configuration": "cartsres_l17_s0p5",
+        "utterances": 352,
+        "word_errors": 324,
+        "reference_words": 3085,
+        "corpus_wer": 0.10502431118314424,
+        "exact_matches": 205,
+        "mean_gate": 0.5647525308893158
+      },
+      {
+        "configuration": "cartsres_l17_s1",
+        "utterances": 352,
+        "word_errors": 325,
+        "reference_words": 3085,
+        "corpus_wer": 0.1053484602917342,
+        "exact_matches": 204,
+        "mean_gate": 0.5647525308893158
+      },
+      {
+        "configuration": "cartsres_l1619_s0p5",
+        "utterances": 352,
+        "word_errors": 322,
+        "reference_words": 3085,
+        "corpus_wer": 0.10437601296596434,
+        "exact_matches": 205,
+        "mean_gate": 0.5729113557132554
+      },
+      {
+        "configuration": "cartsres_l1619_s1",
+        "utterances": 352,
+        "word_errors": 323,
+        "reference_words": 3085,
+        "corpus_wer": 0.10470016207455429,
+        "exact_matches": 204,
+        "mean_gate": 0.5784596920692076
+      },
+      {
+        "configuration": "global_l17_s1_control",
+        "utterances": 352,
+        "word_errors": 320,
+        "reference_words": 3085,
+        "corpus_wer": 0.10372771474878444,
+        "exact_matches": 204,
+        "mean_gate": 1.0
+      }
+    ]
+  }
+}
