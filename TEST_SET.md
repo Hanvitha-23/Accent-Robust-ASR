@@ -4,7 +4,7 @@ The final evaluation union contains **3,762 L2-ARCTIC utterances**, 12 held-out 
 
 Public Google Drive link required for course submission:
 
-**PUBLIC_TESTSET_URL**
+**https://drive.google.com/drive/folders/1sCSaXTXN9Q_Iv2rWBhWkFzzXkqbiiunA?usp=sharing**
 
 Raw L2-ARCTIC audio is not committed to GitHub. To construct the exact upload folder from a legal local copy of L2-ARCTIC:
 

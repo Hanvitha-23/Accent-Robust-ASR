@@ -174,7 +174,7 @@ These failures are retained in [the detailed experiment journey](docs/DETAILED_E
 
 - Public GitHub: https://github.com/Hanvitha-23/Accent-Robust-ASR
 - Hugging Face checkpoints: https://huggingface.co/Hanvitha-51/lsa-lora-qwen2-audio
-- Public test-set Google Drive: PUBLIC_TESTSET_URL
+- Public test-set Google Drive: https://drive.google.com/drive/folders/1sCSaXTXN9Q_Iv2rWBhWkFzzXkqbiiunA?usp=sharing
 
 Run `python scripts/update_submission_links.py ...` after creating these repositories. Then run `python scripts/verify_submission.py` before submission.
 
